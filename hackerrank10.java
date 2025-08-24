@@ -1,0 +1,20 @@
+import java.util.Scanner;
+
+public class hackerrank10 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        sc.close();
+
+    
+        String s = Integer.toString(n);
+
+    
+        if (s.equals(String.valueOf(n))) {
+            System.out.println("Good job");
+        } else {
+            System.out.println("Wrong answer");
+        }
+    }
+}
+
